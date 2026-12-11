@@ -1,0 +1,20 @@
+BEYOND PRETTY SCREENS
+Launch package · Rafia Rasool
+
+Release decision
+Offer the digital edition free at launch, with a direct PDF download. The book is designed for self-taught designers, and this route makes the first release easy to share without asking readers to pay, leave an email address, or open a storefront account.
+
+Distribution
+Use this landing page as the public download point. The target for hosting is the private ChatGPT Site registered for this project. Public release was not requested for this preparation turn. Intended launch: January 1, 2027 (Dubai time), based on Rafia’s New Year plan. No launch was scheduled.
+
+Package
+Extract the ZIP and open index.html alongside style.css, preview.js and the assets folder. The two download links point to the full PDF. The three sample pages open individually when scripting is disabled.
+
+Book description
+Beyond Pretty Screens is an illustrated guide for self-taught UX and product designers. Across eight chapters, readers learn to frame user problems, conduct research, map journeys, design clear interfaces and interaction states, run usability tests, and explain their decisions. Each chapter ends with a worked example and a practice activity.
+
+Author biography
+Rafia Rasool is a Dubai-based product and UI/UX designer who works across fintech, SaaS, e-commerce, and fitness. Her work spans research, user flows, prototyping, design systems, and developer handoff. She wrote Beyond Pretty Screens to help self-taught designers connect the tools they learn with the decisions they need to make on real projects.
+
+Verification
+The PDF contains 143 pages, 134 working internal links and 15 bookmarks. Both download anchors resolve to the packaged PDF, and all local page and preview assets were checked. Hosting and a live browser download require a deployable public or private URL. The workspace could not reach the hosting Git endpoint or start a local preview server.
