@@ -17,4 +17,4 @@ Author biography
 Rafia Rasool is a Dubai-based product and UI/UX designer who works across fintech, SaaS, e-commerce, and fitness. Her work spans research, user flows, prototyping, design systems, and developer handoff. She wrote Beyond Pretty Screens to help self-taught designers connect the tools they learn with the decisions they need to make on real projects.
 
 Verification
-The PDF contains 143 pages, 134 working internal links and 15 bookmarks. Both download anchors resolve to the packaged PDF, and all local page and preview assets were checked. Hosting and a live browser download require a deployable public or private URL. The workspace could not reach the hosting Git endpoint or start a local preview server.
+The PDF contains 100 pages, 134 working internal links and 15 bookmarks. Both download anchors resolve to the packaged PDF, and all local page and preview assets were checked. Hosting and a live browser download require a deployable public or private URL. The workspace could not reach the hosting Git endpoint or start a local preview server.
